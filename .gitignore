@@ -1,0 +1,9 @@
+# Ignore Wireshark captures
+*.pcap
+*.pcapng
+
+# Ignore virtual environment
+venv/
+
+# Ignore cache
+__pycache__/
